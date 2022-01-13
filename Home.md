@@ -1,3 +1,3 @@
 ### Machine Setup Configurations
 
-LinuxCNC
+[LinucCNC](https://github.com/rktech-de/Inkscape/wiki/LinuxCNC#linuxcnc)
