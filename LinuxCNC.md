@@ -1,4 +1,4 @@
-## LinuxCNC
+## LinuxCNC (analog out)
 
 Laser connected by:
 | Name | Direction | LinuxCNC signal-name                             | Description |
