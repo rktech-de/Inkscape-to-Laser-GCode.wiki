@@ -18,7 +18,7 @@ chmod 644 *.inx
 
 The extension can be started with: *Extension => GCode Laser Tools => Raster2Laser NG*
 
-The pull down entry can be changed in the *.inx file, look for <submenu name="GCode Laser tools"/>
+The pull down entry can be changed in the *.inx file, look for `<submenu name="GCode Laser tools"/>`
 
 ### Usage of "Raster2Laser NG"
 
