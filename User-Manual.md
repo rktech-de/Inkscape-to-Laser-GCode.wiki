@@ -124,6 +124,6 @@ Todo....
 
 
 
-### Machine Setup Configuration Examples
+# Machine Setup Configuration Examples
 
 [LinuxCNC](Machine-Setup-Configuration-Examples)
