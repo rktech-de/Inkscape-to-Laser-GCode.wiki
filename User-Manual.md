@@ -82,6 +82,18 @@ Possible variables to be used for this four parameters
 
 Depending on the `Scan image lines` configuration the slicing is done horizontal (X or B) or vertical (Y or A). The slicing will always start top-left from the inkskape image. I will describe it for the horizontal slicing, vor vertical it is the same but 90° rotated.
 
+![](/home/rainer/Projekte/gitHub/Inkscape.wiki/description_ScanLine.svg)
+
+|| Configuration used for this picture |
+| ----------------------- | ------------------- |
+| Scan image lines | Left to Right |
+| Zero point for width | Left |
+| Resolution | 5 pixel/mm |
+| Acceleration distance | 15 mm |
+| Minimum laser power value | 10 |
+| Maximum laser power value| 100 |
+| Laser on threshold | 254 |
+
 In the scan line the most left and right not white pixel is searched. This is the beginning and end position of the engraving path and the laser should move here with constant velocity (feed rate). So the most left and right withe area is not used for the path calculation. With the setting `Distance for acceleration` an additional distance is added to the left and right of the engraving path with laser power set to `Minimum laser power value` to allow the machine to accelerate and decelerate. This will prevent darker/deeper engraving at the left and right side of the engraved picture. Even if this setting is set to 0, it will be added one pixel with laser power minimum on both sides.
 
 If the complete scan line is white no GCode is generated for this line. The start position of the next line will be calculated  depending on the `Scan image lines` setting.
