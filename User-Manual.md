@@ -82,7 +82,7 @@ Possible variables to be used for this four parameters
 
 Depending on the `Scan image lines` configuration the slicing is done horizontal (X or B) or vertical (Y or A). The slicing will always start top-left from the inkskape image. I will describe it for the horizontal slicing, vor vertical it is the same but 90° rotated.
 
-![](description_ScanLine.svg)
+<img src="description_ScanLine.svg" style="zoom:150%;" />
 
 || Configuration used for this picture |
 | ----------------------- | ------------------- |
