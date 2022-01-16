@@ -84,17 +84,19 @@ Depending on the `Scan image lines` configuration the slicing is done horizontal
 
 <img src="description_ScanLine.svg" style="zoom:150%;" />
 
-|| Configuration used for this picture |
+|Configuration used for this example|  |
 | ----------------------- | ------------------- |
-| Scan image lines | Left to Right |
-| Zero point for width | Left |
-| Resolution | 5 pixel/mm |
-| Acceleration distance | 15 mm |
-| Minimum laser power value | 10 |
-| Maximum laser power value| 100 |
-| Laser on threshold | 254 |
+| `Scan image lines` | Left to Right |
+| `Zero point for width` | Left |
+| `Resolution` | 5 pixel/mm |
+| `Acceleration distance` | 15 mm |
+| `Minimum laser power value` | 10 |
+| `Maximum laser power value` | 100 |
+| `Laser on threshold` | 254 |
 
 In the scan line the most left and right not white pixel is searched. This is the beginning and end position of the engraving path and the laser should move here with constant velocity (feed rate). So the most left and right withe area is not used for the path calculation. With the setting `Distance for acceleration` an additional distance is added to the left and right of the engraving path with laser power set to `Minimum laser power value` to allow the machine to accelerate and decelerate. This will prevent darker/deeper engraving at the left and right side of the engraved picture. Even if this setting is set to 0, it will be added one pixel with laser power minimum on both sides.
+
+In this example the minim laser power is set to 10 so the laser is not turned off during acceleration and next line traveling. This could result in unwanted lines if the laser feed rate is below the engraving feed rate and happens for sure wen the laser change the direction. to avoid this you can use the Laser on/off command and the Laser on threshold parameter. Set the `Laser on threshold parameter`  to 254, the `Laser on command` to *{POWT}*, the `Laser off command` to 0, and replace the *{POWT}* in the Power level change code to *{PCMT}* this will use 0 when the image color is white or the the laser is accelerating or traveling and use the laser power value if the image color is not white.
 
 If the complete scan line is white no GCode is generated for this line. The start position of the next line will be calculated  depending on the `Scan image lines` setting.
 
