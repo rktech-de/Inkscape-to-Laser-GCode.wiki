@@ -22,6 +22,36 @@
     <marker
        inkscape:isstock="true"
        style="overflow:visible"
+       id="marker1770"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lstart">
+      <path
+         inkscape:connector-curvature="0"
+         transform="matrix(0.8,0,0,0.8,10,0)"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path1768" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker1766"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lstart">
+      <path
+         transform="matrix(0.8,0,0,0.8,10,0)"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path1764"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
        id="marker3174"
        refX="0"
        refY="0"
@@ -53,7 +83,8 @@
        refX="0"
        id="Arrow1Lstart"
        style="overflow:visible"
-       inkscape:isstock="true">
+       inkscape:isstock="true"
+       inkscape:collect="always">
       <path
          id="path2050"
          d="M 0,0 5,-5 -12.5,0 5,5 Z"
@@ -85,26 +116,6 @@
          offset="1"
          id="stop1951" />
     </linearGradient>
-    <linearGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient1953"
-       id="linearGradient1955"
-       x1="37.041668"
-       y1="48.291668"
-       x2="7.9375"
-       y2="48.291668"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="translate(-1.2715658e-5,193.14582)" />
-    <linearGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient1961"
-       id="linearGradient1963"
-       x1="105.78334"
-       y1="48.291668"
-       x2="134.9875"
-       y2="48.291668"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="translate(-1.2715658e-5,193.14582)" />
     <marker
        inkscape:stockid="Arrow1Lstart"
        orient="auto"
@@ -127,7 +138,8 @@
        refX="0"
        id="Arrow1Lstart-0-8"
        style="overflow:visible"
-       inkscape:isstock="true">
+       inkscape:isstock="true"
+       inkscape:collect="always">
       <path
          inkscape:connector-curvature="0"
          id="path2050-4-1"
@@ -166,17 +178,6 @@
          style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
          transform="matrix(0.8,0,0,0.8,10,0)" />
     </marker>
-    <radialGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient2649"
-       id="radialGradient2651"
-       cx="71.4375"
-       cy="41.677082"
-       fx="71.4375"
-       fy="41.677082"
-       r="63.549995"
-       gradientTransform="matrix(1,0,0,0.24980331,-1.2715658e-5,224.41183)"
-       gradientUnits="userSpaceOnUse" />
     <linearGradient
        inkscape:collect="always"
        xlink:href="#linearGradient1953"
@@ -217,14 +218,14 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.4"
-     inkscape:cx="385.49634"
-     inkscape:cy="158.23997"
+     inkscape:cx="300.0607"
+     inkscape:cy="320.11739"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="true"
      inkscape:window-width="1920"
      inkscape:window-height="1135"
-     inkscape:window-x="1920"
+     inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1">
     <inkscape:grid
@@ -410,7 +411,7 @@
          id="tspan939-3"
          x="140.79448"
          y="250.22591"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px">Pixel Value </tspan></text>
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px">Pixel Values (from scan line 3) </tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -804,7 +805,7 @@
        id="rect817-10-2"
        width="5.2916694"
        height="5.2916651"
-       x="2.6458204"
+       x="2.6458311"
        y="277.15625" />
     <rect
        style="fill:#b5b7e2;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -934,8 +935,8 @@
        id="rect817-10-29"
        width="5.2916694"
        height="5.2916651"
-       x="50.270813"
-       y="266.57291" />
+       x="50.270828"
+       y="266.57294" />
     <rect
        style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect817-10-6-96"
@@ -948,7 +949,7 @@
        id="rect817-10-2-0"
        width="5.2916694"
        height="5.2916651"
-       x="50.270813"
+       x="50.270832"
        y="277.15625" />
     <rect
        style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -1102,7 +1103,7 @@
            height="120"
            x="200"
            y="247.51968" /></flowRegion><flowPara
-         id="flowPara1580"></flowPara></flowRoot>    <rect
+         id="flowPara1580" /></flowRoot>    <rect
        style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect817-10-07-2"
        width="5.2916694"
@@ -1121,7 +1122,7 @@
        id="rect817-10-2-8-5"
        width="5.2916694"
        height="5.2916651"
-       x="82.020821"
+       x="82.020828"
        y="277.15625" />
     <rect
        style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -1179,7 +1180,7 @@
        id="rect817-10-07-4"
        width="5.2916694"
        height="5.2916651"
-       x="92.604156"
+       x="92.604164"
        y="266.57291" />
     <rect
        style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -1193,7 +1194,7 @@
        id="rect817-10-2-8-1"
        width="5.2916694"
        height="5.2916651"
-       x="92.604156"
+       x="92.604164"
        y="277.15625" />
     <rect
        style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
@@ -1258,22 +1259,22 @@
        id="rect817-10-6-5-05"
        width="5.2916694"
        height="5.2916651"
-       x="103.18748"
+       x="103.18749"
        y="271.86459" />
     <rect
        style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect817-10-2-8-0"
        width="5.2916694"
        height="5.2916651"
-       x="103.18748"
+       x="103.1875"
        y="277.15625" />
     <rect
        style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect817-10-2-5-7-2"
        width="5.2916694"
        height="5.2916651"
-       x="103.18748"
-       y="282.44791" />
+       x="103.18749"
+       y="282.44794" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
@@ -1330,8 +1331,8 @@
        id="rect817-10-6-5-9"
        width="5.2916694"
        height="5.2916651"
-       x="132.29164"
-       y="271.86456" />
+       x="132.29167"
+       y="271.86459" />
     <rect
        style="fill:#4ebdbd;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect817-10-2-8-4"
@@ -1401,7 +1402,7 @@
            height="105"
            x="380"
            y="252.51968" /></flowRegion><flowPara
-         id="flowPara1720"></flowPara></flowRoot>    <rect
+         id="flowPara1720" /></flowRoot>    <rect
        style="fill:#4ebdbd;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        id="rect817-10-68"
        width="5.2916694"
@@ -1715,510 +1716,6 @@
        id="path2048-0"
        inkscape:connector-type="polyline"
        inkscape:connector-curvature="0" />
-    <rect
-       y="246.72916"
-       x="42.333321"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2672"
-       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="47.624985"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2674"
-       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="52.916653"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2676"
-       style="fill:#010101;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="58.208321"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2678"
-       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="63.499985"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2680"
-       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="68.791656"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2682"
-       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="74.083321"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2684"
-       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="79.374992"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2686"
-       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="84.666656"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2688"
-       style="fill:#e1e1e1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="89.958321"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2690"
-       style="fill:#e1e1e1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="95.249992"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2692"
-       style="fill:#404040;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="100.54165"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2694"
-       style="fill:#404040;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="7.9374876"
-       height="5.2916651"
-       width="29.104166"
-       id="rect2696"
-       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="238.79166"
-       x="7.9374862"
-       height="5.2916651"
-       width="29.104166"
-       id="rect2698"
-       style="opacity:0.98999999;fill:url(#linearGradient1955);fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="246.72916"
-       x="105.83334"
-       height="5.2916651"
-       width="29.104166"
-       id="rect2700"
-       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="238.79166"
-       x="105.83334"
-       height="5.2916651"
-       width="29.104166"
-       id="rect2702"
-       style="fill:url(#linearGradient1963);fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="238.79166"
-       x="37.041653"
-       height="5.2916651"
-       width="68.791679"
-       id="rect2704"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text2708"
-       y="242.4774"
-       x="8.50282"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="242.4774"
-         x="8.50282"
-         id="tspan2706"
-         sodipodi:role="line">Acceleration distance</tspan></text>
-    <text
-       id="text2712"
-       y="242.65828"
-       x="62.620571"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="242.65828"
-         x="62.620571"
-         id="tspan2710"
-         sodipodi:role="line">Engraving path</tspan></text>
-    <text
-       id="text2716"
-       y="242.5719"
-       x="106.02071"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="242.5719"
-         x="106.02071"
-         id="tspan2714"
-         sodipodi:role="line">Deceleration distance</tspan></text>
-    <text
-       id="text2720"
-       y="250.22591"
-       x="140.79448"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="250.22591"
-         x="140.79448"
-         id="tspan2718"
-         sodipodi:role="line">Pixel Value </tspan></text>
-    <text
-       id="text2724"
-       y="254.84547"
-       x="140.55014"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.84547"
-         x="140.55014"
-         id="tspan2722"
-         sodipodi:role="line">X position [mm]</tspan></text>
-    <text
-       id="text2728"
-       y="279.54684"
-       x="140.29099"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="279.54684"
-         x="140.29099"
-         id="tspan2726"
-         sodipodi:role="line">{POWT} Calculated laser power</tspan></text>
-    <text
-       id="text2732"
-       y="250.13208"
-       x="8.9752932"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="250.13208"
-         x="8.9752932"
-         id="tspan2730"
-         sodipodi:role="line">256</tspan></text>
-    <text
-       id="text2736"
-       y="250.13208"
-       x="107.2491"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="250.13208"
-         x="107.2491"
-         id="tspan2734"
-         sodipodi:role="line">256</tspan></text>
-    <text
-       id="text2740"
-       y="250.13208"
-       x="43.087643"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="250.13208"
-         x="43.087643"
-         id="tspan2738"
-         sodipodi:role="line">255</tspan></text>
-    <text
-       id="text2744"
-       y="250.13208"
-       x="48.379311"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="250.13208"
-         x="48.379311"
-         id="tspan2742"
-         sodipodi:role="line">255</tspan></text>
-    <text
-       id="text2748"
-       y="250.13208"
-       x="74.837646"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="250.13208"
-         x="74.837646"
-         id="tspan2746"
-         sodipodi:role="line">255</tspan></text>
-    <text
-       id="text2752"
-       y="250.13208"
-       x="80.129318"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="250.13208"
-         x="80.129318"
-         id="tspan2750"
-         sodipodi:role="line">255</tspan></text>
-    <text
-       id="text2756"
-       y="250.13208"
-       x="85.420982"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke-width:0.26458332px"
-         y="250.13208"
-         x="85.420982"
-         id="tspan2754"
-         sodipodi:role="line">254</tspan></text>
-    <text
-       id="text2760"
-       y="250.13208"
-       x="90.712646"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#000000;fill-opacity:1;stroke-width:0.26458332px"
-         y="250.13208"
-         x="90.712646"
-         id="tspan2758"
-         sodipodi:role="line">254</tspan></text>
-    <text
-       id="text2764"
-       y="250.13208"
-       x="96.665802"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke-width:0.26458332px"
-         y="250.13208"
-         x="96.665802"
-         id="tspan2762"
-         sodipodi:role="line">64</tspan></text>
-    <text
-       id="text2768"
-       y="250.13208"
-       x="102.05198"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#ffffff;fill-opacity:1;stroke-width:0.26458332px"
-         y="250.13208"
-         x="102.05198"
-         id="tspan2766"
-         sodipodi:role="line">64</tspan></text>
-    <text
-       id="text2772"
-       y="250.13313"
-       x="54.956093"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#ebebeb;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#ebebeb;fill-opacity:1;stroke-width:0.26458332px"
-         y="250.13313"
-         x="54.956093"
-         id="tspan2770"
-         sodipodi:role="line">0</tspan></text>
-    <text
-       id="text2776"
-       y="250.13313"
-       x="60.247761"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#ebebeb;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#ebebeb;fill-opacity:1;stroke-width:0.26458332px"
-         y="250.13313"
-         x="60.247761"
-         id="tspan2774"
-         sodipodi:role="line">0</tspan></text>
-    <text
-       id="text2780"
-       y="250.13313"
-       x="65.539436"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#ebebeb;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#ebebeb;fill-opacity:1;stroke-width:0.26458332px"
-         y="250.13313"
-         x="65.539436"
-         id="tspan2778"
-         sodipodi:role="line">0</tspan></text>
-    <text
-       id="text2784"
-       y="250.13313"
-       x="70.8311"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#ebebeb;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#ebebeb;fill-opacity:1;stroke-width:0.26458332px"
-         y="250.13313"
-         x="70.8311"
-         id="tspan2782"
-         sodipodi:role="line">0</tspan></text>
-    <text
-       id="text2788"
-       y="254.59691"
-       x="6.1986079"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.59691"
-         x="6.1986079"
-         id="tspan2786"
-         sodipodi:role="line">-15.0</tspan></text>
-    <text
-       id="text2792"
-       y="254.86418"
-       x="35.703678"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="35.703678"
-         id="tspan2790"
-         sodipodi:role="line">0.0</tspan></text>
-    <text
-       id="text2796"
-       y="254.86418"
-       x="40.995346"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="40.995346"
-         id="tspan2794"
-         sodipodi:role="line">0.2</tspan></text>
-    <text
-       id="text2800"
-       y="254.86418"
-       x="46.28701"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="46.28701"
-         id="tspan2798"
-         sodipodi:role="line">0.4</tspan></text>
-    <text
-       id="text2804"
-       y="254.86418"
-       x="51.578678"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="51.578678"
-         id="tspan2802"
-         sodipodi:role="line">0.6</tspan></text>
-    <text
-       id="text2808"
-       y="254.86418"
-       x="56.870346"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="56.870346"
-         id="tspan2806"
-         sodipodi:role="line">0.8</tspan></text>
-    <text
-       id="text2812"
-       y="254.86418"
-       x="62.16201"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="62.16201"
-         id="tspan2810"
-         sodipodi:role="line">1.0</tspan></text>
-    <text
-       id="text2816"
-       y="254.86418"
-       x="67.453682"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="67.453682"
-         id="tspan2814"
-         sodipodi:role="line">1.2</tspan></text>
-    <text
-       id="text2820"
-       y="254.86418"
-       x="72.745346"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="72.745346"
-         id="tspan2818"
-         sodipodi:role="line">1.4</tspan></text>
-    <text
-       id="text2824"
-       y="254.86418"
-       x="78.03701"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="78.03701"
-         id="tspan2822"
-         sodipodi:role="line">1.6</tspan></text>
-    <text
-       id="text2828"
-       y="254.86418"
-       x="83.328682"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="83.328682"
-         id="tspan2826"
-         sodipodi:role="line">1.8</tspan></text>
-    <text
-       id="text2832"
-       y="254.86418"
-       x="88.620346"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="88.620346"
-         id="tspan2830"
-         sodipodi:role="line">2.0</tspan></text>
-    <text
-       id="text2836"
-       y="254.86418"
-       x="93.91201"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="93.91201"
-         id="tspan2834"
-         sodipodi:role="line">2.2</tspan></text>
-    <text
-       id="text2840"
-       y="254.86418"
-       x="99.203682"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="99.203682"
-         id="tspan2838"
-         sodipodi:role="line">2.4</tspan></text>
-    <text
-       id="text2844"
-       y="254.86418"
-       x="104.49535"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="254.86418"
-         x="104.49535"
-         id="tspan2842"
-         sodipodi:role="line">2.6</tspan></text>
     <text
        id="text2848"
        y="254.86418"
@@ -2230,89 +1727,6 @@
          x="133.55759"
          id="tspan2846"
          sodipodi:role="line">17.6</tspan></text>
-    <rect
-       y="266.57291"
-       x="2.6458209"
-       height="5.2916651"
-       width="5.2916689"
-       id="rect2850"
-       style="fill:#b5b7e2;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text2854"
-       y="274.19357"
-       x="140.26755"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="274.19357"
-         x="140.26755"
-         id="tspan2852"
-         sodipodi:role="line">{PIXV} Pixel Value</tspan></text>
-    <text
-       id="text2858"
-       y="268.99295"
-       x="140.16078"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="268.99295"
-         x="140.16078"
-         id="tspan2856"
-         sodipodi:role="line">{XPOS} Calculated X position</tspan></text>
-    <rect
-       y="271.86456"
-       x="2.6458204"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2860"
-       style="fill:#b5b7e2;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="277.15625"
-       x="2.6458204"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2862"
-       style="fill:#b5b7e2;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="282.44791"
-       x="2.6458204"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2864"
-       style="fill:#b5b7e2;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text2868"
-       y="270.00418"
-       x="2.8606684"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="270.00418"
-         x="2.8606684"
-         id="tspan2866"
-         sodipodi:role="line">-15.0</tspan></text>
-    <text
-       id="text2872"
-       y="275.26749"
-       x="3.4744999"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="275.26749"
-         x="3.4744999"
-         id="tspan2870"
-         sodipodi:role="line">256</tspan></text>
-    <text
-       id="text2876"
-       y="280.66177"
-       x="3.1495917"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="280.66177"
-         x="3.1495917"
-         id="tspan2874"
-         sodipodi:role="line">10.0</tspan></text>
     <text
        id="text2880"
        y="284.62323"
@@ -2325,775 +1739,6 @@
          id="tspan2878"
          sodipodi:role="line">{PCMT} Laser on/off command</tspan></text>
     <text
-       id="text2884"
-       y="285.85895"
-       x="3.819514"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="285.85895"
-         x="3.819514"
-         id="tspan2882"
-         sodipodi:role="line">off</tspan></text>
-    <rect
-       y="266.57291"
-       x="39.687481"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2886"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="271.86456"
-       x="39.687481"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2888"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="277.15625"
-       x="39.687481"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2890"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="282.44791"
-       x="39.687481"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2892"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text2896"
-       y="270.00418"
-       x="40.842125"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="270.00418"
-         x="40.842125"
-         id="tspan2894"
-         sodipodi:role="line">0.2</tspan></text>
-    <text
-       id="text2900"
-       y="275.26749"
-       x="41.727947"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="275.26749"
-         x="41.727947"
-         id="tspan2898"
-         sodipodi:role="line">0</tspan></text>
-    <text
-       id="text2904"
-       y="280.66177"
-       x="40.474884"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="280.66177"
-         x="40.474884"
-         id="tspan2902"
-         sodipodi:role="line">100</tspan></text>
-    <text
-       id="text2908"
-       y="285.85895"
-       x="41.06649"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="285.85895"
-         x="41.06649"
-         id="tspan2906"
-         sodipodi:role="line">on</tspan></text>
-    <rect
-       y="266.57291"
-       x="50.270813"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2910"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="271.86459"
-       x="50.270813"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2912"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="277.15625"
-       x="50.270813"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2914"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="282.44791"
-       x="50.270813"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2916"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text2920"
-       y="270.00421"
-       x="51.420166"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="270.00421"
-         x="51.420166"
-         id="tspan2918"
-         sodipodi:role="line">0.6</tspan></text>
-    <text
-       id="text2924"
-       y="275.26752"
-       x="51.110077"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="275.26752"
-         x="51.110077"
-         id="tspan2922"
-         sodipodi:role="line">255</tspan></text>
-    <text
-       id="text2928"
-       y="280.66177"
-       x="50.774586"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="280.66177"
-         x="50.774586"
-         id="tspan2926"
-         sodipodi:role="line">10.0</tspan></text>
-    <text
-       id="text2932"
-       y="285.85895"
-       x="51.444508"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="285.85895"
-         x="51.444508"
-         id="tspan2930"
-         sodipodi:role="line">off</tspan></text>
-    <rect
-       y="266.57291"
-       x="71.437492"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2934"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="271.86459"
-       x="71.437492"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2936"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="277.15625"
-       x="71.437492"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2938"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="282.44791"
-       x="71.437492"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2940"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text2944"
-       y="270.00421"
-       x="72.515938"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="270.00421"
-         x="72.515938"
-         id="tspan2942"
-         sodipodi:role="line">1.4</tspan></text>
-    <text
-       id="text2948"
-       y="275.173"
-       x="73.477959"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="275.173"
-         x="73.477959"
-         id="tspan2946"
-         sodipodi:role="line">0</tspan></text>
-    <text
-       id="text2952"
-       y="280.66177"
-       x="72.224899"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="280.66177"
-         x="72.224899"
-         id="tspan2950"
-         sodipodi:role="line">100</tspan></text>
-    <text
-       id="text2956"
-       y="285.85895"
-       x="72.816505"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="285.85895"
-         x="72.816505"
-         id="tspan2954"
-         sodipodi:role="line">on</tspan></text>
-    <rect
-       y="246.72916"
-       x="37.041653"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2958"
-       style="fill:#010101;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text2962"
-       y="250.13313"
-       x="39.081093"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#ebebeb;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#ebebeb;fill-opacity:1;stroke-width:0.26458332px"
-         y="250.13313"
-         x="39.081093"
-         id="tspan2960"
-         sodipodi:role="line">0</tspan></text>
-    <rect
-       y="266.57291"
-       x="82.020821"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2964"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="271.86459"
-       x="82.020821"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2966"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="277.15625"
-       x="82.020821"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2968"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="282.44791"
-       x="82.020821"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2970"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text2974"
-       y="270.00421"
-       x="83.131012"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="270.00421"
-         x="83.131012"
-         id="tspan2972"
-         sodipodi:role="line">1.8</tspan></text>
-    <text
-       id="text2978"
-       y="275.45648"
-       x="82.860085"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="275.45648"
-         x="82.860085"
-         id="tspan2976"
-         sodipodi:role="line">255</tspan></text>
-    <text
-       id="text2982"
-       y="280.66177"
-       x="82.52459"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="280.66177"
-         x="82.52459"
-         id="tspan2980"
-         sodipodi:role="line">10.0</tspan></text>
-    <text
-       id="text2986"
-       y="285.85895"
-       x="83.194511"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="285.85895"
-         x="83.194511"
-         id="tspan2984"
-         sodipodi:role="line">off</tspan></text>
-    <rect
-       y="266.57291"
-       x="92.604156"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2988"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="271.86459"
-       x="92.604156"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2990"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="277.15625"
-       x="92.604156"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2992"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="282.44791"
-       x="92.604156"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect2994"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text2998"
-       y="270.00421"
-       x="93.759857"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="270.00421"
-         x="93.759857"
-         id="tspan2996"
-         sodipodi:role="line">2.2</tspan></text>
-    <text
-       id="text3002"
-       y="275.26752"
-       x="93.404259"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="275.26752"
-         x="93.404259"
-         id="tspan3000"
-         sodipodi:role="line">254</tspan></text>
-    <text
-       id="text3006"
-       y="280.66177"
-       x="93.107925"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="280.66177"
-         x="93.107925"
-         id="tspan3004"
-         sodipodi:role="line">10.4</tspan></text>
-    <text
-       id="text3010"
-       y="285.85895"
-       x="93.98317"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="285.85895"
-         x="93.98317"
-         id="tspan3008"
-         sodipodi:role="line">on</tspan></text>
-    <rect
-       y="266.57291"
-       x="103.18748"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3012"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="271.86459"
-       x="103.18748"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3014"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="277.15625"
-       x="103.18748"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3016"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="282.44791"
-       x="103.18748"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3018"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text3022"
-       y="270.00421"
-       x="104.33791"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="270.00421"
-         x="104.33791"
-         id="tspan3020"
-         sodipodi:role="line">2.6</tspan></text>
-    <text
-       id="text3026"
-       y="275.362"
-       x="104.58556"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="275.362"
-         x="104.58556"
-         id="tspan3024"
-         sodipodi:role="line">64</tspan></text>
-    <text
-       id="text3030"
-       y="280.66177"
-       x="103.69125"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="280.66177"
-         x="103.69125"
-         id="tspan3028"
-         sodipodi:role="line">77.4</tspan></text>
-    <text
-       id="text3034"
-       y="285.85895"
-       x="104.56651"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="285.85895"
-         x="104.56651"
-         id="tspan3032"
-         sodipodi:role="line">on</tspan></text>
-    <rect
-       y="266.57291"
-       x="132.29164"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3036"
-       style="fill:#4ebdbd;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="271.86456"
-       x="132.29164"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3038"
-       style="fill:#4ebdbd;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="277.15625"
-       x="132.29164"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3040"
-       style="fill:#4ebdbd;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="282.44791"
-       x="132.29164"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3042"
-       style="fill:#4ebdbd;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text3046"
-       y="270.00418"
-       x="132.79329"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="270.00418"
-         x="132.79329"
-         id="tspan3044"
-         sodipodi:role="line">17.6</tspan></text>
-    <text
-       id="text3050"
-       y="275.26749"
-       x="133.12032"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="275.26749"
-         x="133.12032"
-         id="tspan3048"
-         sodipodi:role="line">256</tspan></text>
-    <text
-       id="text3054"
-       y="280.66177"
-       x="132.79541"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="280.66177"
-         x="132.79541"
-         id="tspan3052"
-         sodipodi:role="line">10.0</tspan></text>
-    <text
-       id="text3058"
-       y="285.85895"
-       x="133.46533"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="285.85895"
-         x="133.46533"
-         id="tspan3056"
-         sodipodi:role="line">off</tspan></text>
-    <rect
-       y="266.57291"
-       x="34.395813"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3060"
-       style="fill:#4ebdbd;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="271.86459"
-       x="34.395813"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3062"
-       style="fill:#4ebdbd;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="277.15625"
-       x="34.395813"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3064"
-       style="fill:#4ebdbd;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="282.44791"
-       x="34.395813"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3066"
-       style="fill:#4ebdbd;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text3070"
-       y="270.00421"
-       x="35.547283"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="270.00421"
-         x="35.547283"
-         id="tspan3068"
-         sodipodi:role="line">0.0</tspan></text>
-    <text
-       id="text3074"
-       y="275.26752"
-       x="35.224491"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="275.26752"
-         x="35.224491"
-         id="tspan3072"
-         sodipodi:role="line">256</tspan></text>
-    <text
-       id="text3078"
-       y="280.66177"
-       x="34.899586"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="280.66177"
-         x="34.899586"
-         id="tspan3076"
-         sodipodi:role="line">10.0</tspan></text>
-    <text
-       id="text3082"
-       y="285.85895"
-       x="35.569508"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="285.85895"
-         x="35.569508"
-         id="tspan3080"
-         sodipodi:role="line">off</tspan></text>
-    <text
-       id="text3086"
-       y="290.29288"
-       x="140.23329"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="290.29288"
-         x="140.23329"
-         id="tspan3084"
-         sodipodi:role="line">command parsing with</tspan></text>
-    <text
-       id="text3090"
-       y="293.27927"
-       x="142.65063"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="293.27927"
-         x="142.65063"
-         id="tspan3088"
-         sodipodi:role="line">SOL: Start off line code</tspan></text>
-    <text
-       id="text3094"
-       y="295.95197"
-       x="142.59589"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="295.95197"
-         x="142.59589"
-         id="tspan3092"
-         sodipodi:role="line">PLC: Power level change code</tspan></text>
-    <rect
-       y="232.17708"
-       x="7.9374886"
-       height="5.2916651"
-       width="126.99999"
-       id="rect3096"
-       style="opacity:0.98999999;fill:url(#radialGradient2651);fill-opacity:1;fill-rule:evenodd;stroke:#030808;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text3100"
-       y="235.86282"
-       x="61.419483"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="235.86282"
-         x="61.419483"
-         id="tspan3098"
-         sodipodi:role="line">Travel to new line</tspan></text>
-    <path
-       inkscape:connector-curvature="0"
-       inkscape:connector-type="polyline"
-       id="path3102"
-       d="m 1.7467893,239.8451 5.6615313,-5.02219"
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Arrow1Lstart)" />
-    <rect
-       y="287.73956"
-       x="2.6458204"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3104"
-       style="fill:#b5b7e2;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="287.73956"
-       x="34.395813"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3106"
-       style="fill:#4ebdbd;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="287.73956"
-       x="132.29166"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3108"
-       style="fill:#4ebdbd;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="287.73956"
-       x="39.687481"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3110"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="287.73956"
-       x="50.270813"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3112"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="287.73956"
-       x="71.437492"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3114"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="287.73956"
-       x="82.020828"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3116"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="287.73956"
-       x="92.604156"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3118"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <rect
-       y="287.73956"
-       x="103.18749"
-       height="5.2916651"
-       width="5.2916694"
-       id="rect3120"
-       style="fill:#b6f1b1;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
-    <text
-       id="text3124"
-       y="291.1506"
-       x="3.4186099"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="291.1506"
-         x="3.4186099"
-         id="tspan3122"
-         sodipodi:role="line">SOL</tspan></text>
-    <text
-       id="text3128"
-       y="291.1506"
-       x="35.168602"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="291.1506"
-         x="35.168602"
-         id="tspan3126"
-         sodipodi:role="line">PLC</tspan></text>
-    <text
-       id="text3132"
-       y="291.1506"
-       x="40.460266"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="291.1506"
-         x="40.460266"
-         id="tspan3130"
-         sodipodi:role="line">PLC</tspan></text>
-    <text
-       id="text3136"
-       y="291.1506"
-       x="51.043602"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="291.1506"
-         x="51.043602"
-         id="tspan3134"
-         sodipodi:role="line">PLC</tspan></text>
-    <text
        id="text3140"
        y="291.1506"
        x="72.210281"
@@ -3104,73 +1749,6 @@
          x="72.210281"
          id="tspan3138"
          sodipodi:role="line">PLC</tspan></text>
-    <text
-       id="text3144"
-       y="291.1506"
-       x="82.79361"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="291.1506"
-         x="82.79361"
-         id="tspan3142"
-         sodipodi:role="line">PLC</tspan></text>
-    <text
-       id="text3148"
-       y="291.1506"
-       x="93.376945"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="291.1506"
-         x="93.376945"
-         id="tspan3146"
-         sodipodi:role="line">PLC</tspan></text>
-    <text
-       id="text3152"
-       y="291.1506"
-       x="103.96028"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="291.1506"
-         x="103.96028"
-         id="tspan3150"
-         sodipodi:role="line">PLC</tspan></text>
-    <text
-       id="text3156"
-       y="291.1506"
-       x="133.06444"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="291.1506"
-         x="133.06444"
-         id="tspan3154"
-         sodipodi:role="line">PLC</tspan></text>
-    <path
-       inkscape:connector-curvature="0"
-       inkscape:connector-type="polyline"
-       id="path3158"
-       d="M 137.58332,263.92707 H 2.6458206"
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.29943633;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Arrow1Lstart-0-8)" />
-    <text
-       id="text3162"
-       y="262.22815"
-       x="47.818119"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:10.00000015%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-       xml:space="preserve"><tspan
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222223px;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
-         y="262.22815"
-         x="47.818119"
-         id="tspan3160"
-         sodipodi:role="line">Generating one scan line</tspan></text>
-    <path
-       inkscape:connector-curvature="0"
-       inkscape:connector-type="polyline"
-       id="path3164"
-       d="M 6.879154,241.43749 H 1.322904"
-       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.2;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker3174)" />
     <text
        id="text3090-2"
        y="286.99542"

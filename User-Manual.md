@@ -82,7 +82,21 @@ Possible variables to be used for this four parameters
 
 Depending on the `Scan image lines` configuration the slicing is done horizontal (X or B) or vertical (Y or A). The slicing will always start top-left from the inkskape image. I will describe it for the horizontal slicing, for vertical it is the same but 90° rotated.
 
-<img src="description_ScanLine.svg" style="zoom:150%;" />
+![](description_Image.svg)
+
+This is an example image to show how a 15x8 pixel image will be processed, where the zero point is located depending on the configuration.
+
+| Zero point configuration<br />examples | GCode X dimension [mm]<br />5 pixel/mm | GCode Y dimension [mm]<br />5 pixel/mm |
+| -------------------------------------- | -------------------------------------- | -------------------------------------- |
+| Bottom, Left                           | 0.0 .. 3.0                             | 0.0 .. 1.6                             |
+| Bottom, Center                         | -1.5 .. 1.5                            | 0.0 .. 1.6                             |
+| Bottom, Right                          | -3.0 .. 0.0                            | 0.0 .. 1.6                             |
+| Middle, Right                          | -3.0 .. 0.0                            | -0.8 .. 0.8                            |
+| Top, Right                             | -3.0 .. 0.0                            | -1.6 .. 0.0                            |
+
+The Acceleration distance is outside this dimensions , so be aware of it when setting your machine zero position.
+
+The next image show how a image line (scan line 3) is processed.
 
 |Configuration used for this example|  |
 | ----------------------- | ------------------- |
@@ -93,6 +107,8 @@ Depending on the `Scan image lines` configuration the slicing is done horizontal
 | `Minimum laser power value` | 10 |
 | `Maximum laser power value` | 100 |
 | `Laser on threshold` | 254 |
+
+<img src="description_ScanLine.svg" style="zoom:150%;" />
 
 In the scan line the most left and right not white pixel is searched. This is the beginning and end position of the engraving path and the laser should move here with constant velocity (feed rate). So the most left and right withe area is not used for the path calculation. With the setting `Distance for acceleration` an additional distance is added to the left and right of the engraving path with laser power set to `Minimum laser power value` to allow the machine to accelerate and decelerate. This will prevent darker/deeper engraving at the left and right side of the engraved picture. Even if this setting is set to 0, it will be added one pixel with laser power minimum on both sides.
 
