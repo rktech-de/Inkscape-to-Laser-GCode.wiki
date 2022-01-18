@@ -1,8 +1,8 @@
 # Welcome!
 
-[User Manual](User-Manual.md)
+[User Manual](User-Manual)
 
-[Machine setup configuration Examples](Machine-setup-configuration-Examples.md)
+[Machine setup configuration Examples](Machine-setup-configuration-Examples)
 
 
 
