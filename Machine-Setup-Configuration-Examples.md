@@ -7,6 +7,8 @@ Laser connected by:
 | LaserPowerOK | In | motion.digital-in-00 | is high when laser is ready to run |
 | LaserPower | A-Out | motion.analog-out-00 | laser power 0..100 |
 
+This configuration is valid for B/W and gray scale images
+
 | Setting Name                           | Setting Value                                    | Description              |
 | -------------------------------------- |------------------------------------------------- | ------------------------ |
 | `Name of this GCode setting` |  |  |

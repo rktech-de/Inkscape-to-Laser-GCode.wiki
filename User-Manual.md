@@ -76,6 +76,7 @@ Possible variables to be used for this four parameters
 | {PDIR}   | depends on current scan line move direction. Will be: "->", "<-", "/\\" or "\\/" |
 | {POWM}   | configured value from `Minimum laser power value`            |
 | {POWX}   | configured value from `Maximum laser power value`            |
+| {POWL}   | this represents the maximum power level within the current scan line |
 | {PIXV}   | pixel value, intensity of the current pixel, 0 = Black, 255 = white, 256 = outside engraving path |
 
 #### Image slicing
@@ -110,7 +111,9 @@ The next image show how a image line (scan line 3) is processed.
 
 <img src="description_ScanLine.svg" style="zoom:150%;" />
 
-In the scan line the most left and right not white pixel is searched. This is the beginning and end position of the engraving path and the laser should move here with constant velocity (feed rate). So the most left and right withe area is not used for the path calculation. With the setting `Distance for acceleration` an additional distance is added to the left and right of the engraving path with laser power set to `Minimum laser power value` to allow the machine to accelerate and decelerate. This will prevent darker/deeper engraving at the left and right side of the engraved picture. Even if this setting is set to 0, it will be added one pixel with laser power minimum on both sides.
+
+
+With `Optimize scan line` set to `remove blank lines, reduce scan line length` in the scan line the most left and right pixel is searched where the pixel value is equal or below `Laser on threshold` (Laser on condition). otherwise the first and the last pixel is used. This is the beginning and end position of the engraving path and the laser should move here with constant velocity (feed rate). So the most left and right withe area is not used for the path calculation. With the setting `Distance for acceleration` an additional distance is added to the left and right of the engraving path with laser power set to `Minimum laser power value` to allow the machine to accelerate and decelerate. This will prevent darker/deeper engraving at the left and right side of the engraved picture. Even if this setting is set to 0, it will be added one pixel with laser power minimum on both sides.
 
 In this example the minim laser power is set to 10 so the laser is not turned off during acceleration and next line traveling. This could result in unwanted lines if the laser feed rate is below the engraving feed rate and happens for sure wen the laser change the direction. to avoid this you can use the Laser on/off command and the Laser on threshold parameter. Set the `Laser on threshold parameter`  to 254, the `Laser on command` to *{POWT}*, the `Laser off command` to 0, and replace the *{POWT}* in the Power level change code to *{PCMT}* this will use 0 when the image color is white or the the laser is accelerating or traveling and use the laser power value if the image color is not white.
 
@@ -130,27 +133,30 @@ Todo....
 
 #### Configuration Page "G-Code"
 
-| Setting                      | Description                                                  |
-| ---------------------------- | ------------------------------------------------------------ |
-| `Name of this GCode setting` | The idea is, that in the final version there are more G-Code pages planned to easily switch between different setups, this field give you the possibility to give it a meaningful name. it is also put in the comment part of the GCode file |
-| `Init code`                  | Anything you need to setup your machine, you can add the homing sequence here.<br />Among other things I'm starting the laser power supply and wait for the ready signal.<br />You can insert *{NL}* to seperate the commands in different lines. |
-| `Post code`                  | This is the code placed at the end of the GCode file, the M2 command has to be placed here. I also switch off the laser power here. |
-| `Start of line code`         | This code line is generated at the beginning of a new scan line. I use this to go to the start position. the variables *{XPOS}* and *{YPOS}* are substituted with the coordinates. The acceleration distance is included here. you can use *{APOS}* and *{BPOS}* when you are using a rotary A or B axis, this values are in degree and calculated with the workpice diameter setting. Here A corespondent with Y and B with X. <br />*{PDIR}* will give an arrow with the **p**ath **dir**ection, and *{SCNL}* will give the **sc**a**n** **l**ine number. I use this for a comment in the GCode file. Also *{NL}* is possible. |
-| `Power level change code`    | This code line is generated anytime the laser power level changes. Here you should use the *{PCMT}* variable to set the laser ON/OFF command or *{POWT}* variable to set the laser power value defined by the MIN/MAX value for white/black. Also *{XPOS}*, *{YPOS}*, *{APOS}* and *{BPOS}* can (must) be used here. |
-| `Laser ON command`           | When using the *{PCMT}* variable in the code config, it is substituted with this command setting when the image pixel color is below or equal the `Laser on threshold` setting. |
-| `Laser OFF command`          | When using the *{PCMT}* variable in the code config, it is substituted with this command setting when the image pixel color is above  the `Laser on threshold` setting. |
-| `Laser on threshold`         | This value decide whether  the `Laser ON command` or `Laser OFF command` setting is used. If the image pixel value is below or equal the threshold the `Laser ON command`  setting is used for the *{PCMT}* variable otherwise the  `Laser OFF command` setting. A value of 0 means black and 255 is for a white pixel color. |
-| `engraving feed rate`        | This value is put into the *{FEED}* variable.                |
-| `Minimum laser power value`  | This value is put into the *{POWT}* variable if the image pixel is set white. |
-| `Maximum laser power value`  | This value is put into the *{POWT}* variable if the image pixel is set black. |
-| `Distance for acceleration`  | This is the distance added to the left/right or top/bottom to allow the machine to accelerate and decelerate without affect to the engraving. |
-| `Z position`                 | This value is put into the `{ZPOS}` variable.                |
-| `Flip X`                     | The pixel image data is flipped at the X axis (upside down) before prozessing the GCode (Preview image is not flipped). This is useful if your machine coordinate system is different from otheres, if the rotary axis is mounted 180° turned or if you engrave on the backside of glass. To get the final result in the same format then the inkscape image |
-| `Flip Y`                     | The pixel image data is flipped at the Y axis before prozessing the GCode (Preview image is not flipped). |
-| `Zero point for width`       | This will set the zero point for the GCode coordinate system to `Left`, `Center` or `Right`. Flipping the image has no affect to this setting. |
-| `Zero point for height`      | This will set the zero point for the GCode coordinate system to `Top`, `Middle` or `Bottom`. Flipping the image has no affect to this setting. |
-| `Scan image lines`           | Define the processing of the direction of the engraving path as described above in the slicing section. |
-| `Zig zag offset`             | when using `Zig Zag X` or `Fastest X` the offset value is added to X position calculation when move is right to left, same for Y position on bottom to top moves. this can be used for backlash compensation and/or laser power time delays. |
+| Setting                                        | Description                                                  |
+| ---------------------------------------------- | ------------------------------------------------------------ |
+| `Name of this GCode setting`                   | The idea is, that in the final version there are more G-Code pages planned to easily switch between different setups, this field give you the possibility to give it a meaningful name. it is also put in the comment part of the GCode file |
+| `Init code`                                    | Anything you need to setup your machine, you can add the homing sequence here.<br />Among other things I'm starting the laser power supply and wait for the ready signal.<br />You can insert *{NL}* to seperate the commands in different lines. |
+| `Post code`                                    | This is the code placed at the end of the GCode file, the M2 command has to be placed here. I also switch off the laser power here. |
+| `Start of line code`                           | This code line is generated at the beginning of a new scan line. I use this to go to the start position. the variables *{XPOS}* and *{YPOS}* are substituted with the coordinates. The acceleration distance is included here. you can use *{APOS}* and *{BPOS}* when you are using a rotary A or B axis, this values are in degree and calculated with the workpice diameter setting. Here A corespondent with Y and B with X. <br />*{PDIR}* will give an arrow with the **p**ath **dir**ection, and *{SCNL}* will give the **sc**a**n** **l**ine number. I use this for a comment in the GCode file. Also *{NL}* is possible. |
+| `Power level change code`                      | This code line is generated anytime the laser power level changes. Here you should use the *{PCMT}* variable to set the laser ON/OFF command or *{POWT}* variable to set the laser power value defined by the MIN/MAX value for white/black. Also *{XPOS}*, *{YPOS}*, *{APOS}* and *{BPOS}* can (must) be used here. |
+| `Laser ON command`                             | When using the *{PCMT}* variable in the code config, it is substituted with this command setting when the image pixel color is below or equal the `Laser on threshold` setting. |
+| `Laser OFF command`                            | When using the *{PCMT}* variable in the code config, it is substituted with this command setting when the image pixel color is above  the `Laser on threshold` setting. |
+| `Laser on threshold`                           | This value decide whether  the `Laser ON command` or `Laser OFF command` setting is used. If the image pixel value is below or equal the threshold the `Laser ON command`  setting is used for the *{PCMT}* variable otherwise the  `Laser OFF command` setting. A value of 0 means black and 255 is for a white pixel color. It is also used for detection the engraving path borders. |
+| `engraving feed rate`                          | This value is put into the *{FEED}* variable.                |
+| `Minimum laser power value`                    | This value is put into the *{POWT}* variable if the image pixel is set white. |
+| `Maximum laser power value`                    | This value is put into the *{POWT}* variable if the image pixel is set black. |
+| `Distance for acceleration`                    | This is the distance added to the left/right or top/bottom to allow the machine to accelerate and decelerate without affect to the engraving. |
+| `Z position`                                   | This value is put into the `{ZPOS}` variable.                |
+| `Flip X`                                       | The pixel image data is flipped at the X axis (upside down) before prozessing the GCode (Preview image is not flipped). This is useful if your machine coordinate system is different from otheres, if the rotary axis is mounted 180° turned or if you engrave on the backside of glass. To get the final result in the same format then the inkscape image |
+| `Flip Y`                                       | The pixel image data is flipped at the Y axis before prozessing the GCode (Preview image is not flipped). |
+| `Gamma value for laser power output`           | calculate the gamma onto the laser power value, the `Minimum laser power value` and `Maximum laser power value` will not change, but the image will be darker for gamma values grater and brighter for values lower then 1. This can help to compensate the laser and/or material characteristic. |
+| `Zero point for width`                         | This will set the zero point for the GCode coordinate system to `Left`, `Center` or `Right`. Flipping the image has no affect to this setting. |
+| `Zero point for height`                        | This will set the zero point for the GCode coordinate system to `Top`, `Middle` or `Bottom`. Flipping the image has no affect to this setting. |
+| `Optimize scan line`                           | `remove blank lines, reduce scan line length` this will skip lines with all pixel white, and reduce the scan line to the size between the most left and right not white pixel<br />`remove blank lines only` skip lines with all pixels withe, but use the full length of the scan line as engraving path <br />`no movement optimization` use all given scan lines in full length as engraving path |
+| `Scan image lines`                             | Define the processing of the direction of the engraving path as described above in the slicing section. |
+| `Zig zag offset`                               | when using `Zig Zag X` or `Fastest X` the offset value is added to X position calculation when move is right to left, same for Y position on bottom to top moves. this can be used for backlash compensation and/or laser power time delays. |
+| `Interleaved line scan with fixed laser power` | This can help on machines, where the power level change is not fast enough or will stop the laser movement so a dark "edge" is visible on gray level changes.<br />With this configuration switched on a scan line is repeated with all gray levels seperatly. The laser power level for this line is stored in *{POWL}* and can be used in the  `Start of line code` so the power level change can be done "outside" the image. In the `Power level change code` the laser is only switched on and off any more. But switching the laser on and off must be possible without stopping the movement. Be aware, that with using all gray scale levels in |
 
 
 
