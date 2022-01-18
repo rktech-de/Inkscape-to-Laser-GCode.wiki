@@ -8,5 +8,5 @@
 
 Tests
 
-<img src="Glas_1.jpg" alt="Glas1" style="zoom:50%;" /><img src="Glas_2.jpg" alt="Glas2" style="zoom:50%;" />
+<img src="Glas_1.jpg" alt="Glas1" /><img src="Glas_2.jpg" alt="Glas2" />
 
