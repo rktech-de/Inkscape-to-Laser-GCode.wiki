@@ -57,7 +57,7 @@ The settings within this tab are related to produce a B/W or Grayscale image whi
 
 First you need grayscale data if you have an color image source. This can be done with `Color to Grayscale conversion`. Here the examples and differences
 
-| source                  | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/Mona_Lisa_by_Leonardo_da_Vinci_from_C2RMF.jpg" style="zoom:25%;" /> |                                                              |
+| source                  | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/Mona_Lisa_by_Leonardo_da_Vinci_from_C2RMF.jpg" /> |                                                              |
 | ----------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | `0.21R + 0.71G + 0.07B` | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0001_Gray_256_preview.png" style="zoom:48%;" /> | Natural brightness perception of the human eye               |
 | `(R+G+B)/3`             | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0002_Gray_256_preview.png" style="zoom:48%;" /> | Arithmetic mean                                              |
