@@ -2,6 +2,8 @@
 
 for Inkscape 0.9x
 
+[TOC]
+
 ### Installing
 
 Simply copy all the *.py and *.inx files into the folder "Extensions" of Inkscape. Where this is located, take a look into *"Edit => Settings => System"* and use one of the folders configured in *"User extensions"* or *"Inkscape extensions"*
@@ -48,6 +50,58 @@ The Configuration is split into two parts, image processing and GCode generation
 #### Image Processing
 
 Here the output directory and filename are configured also the Laser-Pixel size  and image processing to get a black and white or gray scale image out of an colored picture. 
+
+The settings within this tab are related to produce a B/W or Grayscale image which is stored as a preview PNG file. If you check the `Preview only` checkbox processing will stop after creating this preview and the GCode parser will be not started.
+
+##### Convert a color image into grayscale
+
+First you need grayscale data if you have an color image source. This can be done with `Color to Grayscale conversion`. Here the examples and differences
+
+| source                  | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/Mona_Lisa_by_Leonardo_da_Vinci_from_C2RMF.jpg" style="zoom:25%;" /> |                                                              |
+| ----------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| `0.21R + 0.71G + 0.07B` | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0001_Gray_256_preview.png" style="zoom:48%;" /> | Natural brightness perception of the human eye               |
+| `(R+G+B)/3`             | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0002_Gray_256_preview.png" style="zoom:48%;" /> | Arithmetic mean                                              |
+| `R`                     | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0003_Gray_256_preview.png" style="zoom:48%;" /> | Use only the red channel                                     |
+| `G`                     | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0004_Gray_256_preview.png" style="zoom:48%;" /> | Use only the green channel                                   |
+| `B`                     | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0005_Gray_256_preview.png" style="zoom:48%;" /> | Use only the blue channel                                    |
+| `Max Color`             | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0006_Gray_256_preview.png" style="zoom:48%;" /> | Use the cannel with the highest value<br />This give the brightest image |
+| `Min Color`             | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0007_Gray_256_preview.png" style="zoom:48%;" /> | Use the cannel with the lowest value<br />This give the darkest image |
+
+If non of this settings fits your need, you can do this also with an external Image Manipulation Program (e.g. [GIMP](https://www.gimp.org/)) and use that grayscale result, then this configuration has no effect.
+
+##### Black and White processing
+
+For the laser engraving process the B/W processing is the simplest, the laser has only to change the color or surface, or even not. And some material only allow such processing e.g. glass.
+
+But getting good B/W date from a grayscale image is quite complex. Here are some examples 
+
+(TBD)
+
+| `B/W threshold` =>     | 64                                                           | 128                                                          | 192                                                          |
+| :--------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| `B/W fixed threshold`  | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisaBW_0001_BW_64_preview.png" style="zoom:48%;" /> | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisaBW_0002_BW_128_preview.png" style="zoom:48%;" /> | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisaBW_0003_BW_192_preview.png" style="zoom:48%;" /> |
+| `B/W random threshold` | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisaBW_0004_BW_rnd_preview.png" style="zoom:48%;" /> |                                                              |                                                              |
+|                        |                                                              |                                                              |                                                              |
+|                        |                                                              |                                                              |                                                              |
+|                        |                                                              |                                                              |                                                              |
+|                        |                                                              |                                                              |                                                              |
+|                        |                                                              |                                                              |                                                              |
+
+You also can do this externally with an Image Manipulation Program. If you do so and your source is already B/W you should use this setting:
+
+`Color to Grayscale conversion`  = `(R+G+B)/3` (But doesn't matter)
+
+`B/W conversion algorithm` = `B/W fixed threshold`
+
+`B/W threshold` = 128
+
+##### Grayscale processing
+
+(TBD)
+
+
+
+
 
 #### GCode Parser
 
@@ -136,19 +190,19 @@ Todo....
 | Setting                                   | Description                                                  |
 | ----------------------------------------- | ------------------------------------------------------------ |
 | `Export directory`                        | Directory path                                               |
-| `File Name`                               | File name                                                    |
-| `Add numeric suffix to filename`          |                                                              |
-| `Replace transparency with`               |                                                              |
-| `Resolution`                              | Use laser spot size or 1..10 pixel/mm                        |
-| `Laser spot size[mm]`                     |                                                              |
-| `Color to Grayscale conversion`           | 0.21R + 0.71G + 0.07<br />(R+G+B)/3<br />R<br />G<br />B<br />Max Color<br />Min Color |
-| `B/W conversion algorithm`                | B/W fixed threshold<br/>B/W random threshold<br/>Halftone<br/>Halftone row<br/>Halftone column<br/>Simple2D<br/>Floyd–Steinberg<br/>Jarvis-Judice-Ninke<br/>Grayscale |
-| `B/W threshold`                           |                                                              |
-| `Number of grey levels`                   |                                                              |
-| `Workpiece diameter for rotary axis [mm]` |                                                              |
-| `Use page outline`                        |                                                              |
-| `Preview only`                            |                                                              |
-| `debug`                                   |                                                              |
+| `File Name`                               | File name for the preview and GCode file. The Filename will be extended with additional information which conversion and additional settings where selected. |
+| `Add numeric suffix to filename`          | Sdd a four digit increasing number to the filename so an already created preview and GCode file will not be overwriten |
+| `Replace transparency with`               | This coulour will be used when your object(s) is smaler then the page size to fill the background.<br />Be aware, the the Inkscape document setting for the background coulor did not take affect here, the page background is always handled as "transparnt" coulor. |
+| `Resolution`                              | Select here the number of laser lines per mm you want to engrave depending on your laser spot size, or select  `Use laser spot size` to define it by the spot diameter. |
+| `Laser spot size[mm]`                     | Size of the laser spot diameter to calculate the number of scanlines per mm. This setting will only be used if you select `Use laser spot size` in the `Resolution` configuration. |
+| `Color to Grayscale conversion`           | Type of algorithm how to convert the three RGB values in into one grayscale value. If your source image is already grayscale this setting has no effect.<br />`0.21R + 0.71G + 0.07B` - Natural brightness perception of the human eye <br />`(R+G+B)/3` - Arithmetic mean <br />`R` - Use only the red channel values<br />`G` - Use only the green channel values<br />`B` - Use only the blue channel values<br />`Max Color` - Use the cannel with the highest value<br />`Min Color` - Use the cannel with the lowest value |
+| `B/W conversion algorithm`                | `B/W fixed threshold`<br/>`B/W random threshold`<br/>`Halftone`<br/>`Halftone row`<br/>`Halftone column`<br/>`Simple2D`<br/>`Floyd–Steinberg`<br/>`Jarvis-Judice-Ninke`<br/>`Grayscale` |
+| `B/W threshold`                           | This will specify the threshold when using `B/W fixed threshold`, `Simple2D`, `Floyd–Steinberg` or `Jarvis-Judice-Ninke` as conversion algorithm. For all other algorithms it has no effect |
+| `Number of grey levels`                   | This will specify the number of gray levels when using `Grayscale` as conversion algorithm. For all other algorithms it has no effect |
+| `Workpiece diameter for rotary axis [mm]` | This value is used to calculate the values for the rotary axis {APOS} and {BPOS}, do convert mm into degree values. |
+| `Use page outline`                        | If this check box is set the engraving size and zero point calculation is done by the Inkscape pagesize setting.<br />If not set, this calculation is done by the object size. If there are more then one object at the Inkscape page a bound box around all this objects is used. |
+| `Preview only`                            | Only create the preview image with the given parameters, but do not crate the GCode file |
+| `debug`                                   | Write all configuration settings into the GCode file         |
 
 
 
