@@ -31,7 +31,7 @@ The pull down entry can be changed in the *.inx file, look for `<submenu name="G
 
 ### Motivation
 
-my setup and why I did this fork:
+My setup and why I did this fork:
 
 For Laser engraving and cutting I use this gantry cutter ([AL-1110](https://webseite.sorotec.de/produkte/alu-line/)) with this laser ([PLH3D-6W](https://optlasersgrav.com/Engraving-Laser-Heads-PLH3D-6W-Series)). And because it needs some time (distance) to accelerate to the set feed rate I have add the *"Distance for acceleration"* value which is added to the beginning and end of a scan line, so the engraving process is done with constant velocity.
 
@@ -43,9 +43,11 @@ Even if I tested it only with my setup it should be now possible to use any othe
 
 ### Detailed description 
 
-#### Image Precessing
+The Configuration is split into two parts, image processing and GCode generation.
 
-... ToDo ...
+#### Image Processing
+
+Here the output directory and filename are configured also the Laser-Pixel size  and image processing to get a black and white or gray scale image out of an colored picture. 
 
 #### GCode Parser
 
@@ -131,7 +133,26 @@ If the complete scan line is white no GCode is generated for this line. The star
 
 Todo....
 
-#### Configuration Page "G-Code"
+| Setting                                   | Description                                                  |
+| ----------------------------------------- | ------------------------------------------------------------ |
+| `Export directory`                        | Directory path                                               |
+| `File Name`                               | File name                                                    |
+| `Add numeric suffix to filename`          |                                                              |
+| `Replace transparency with`               |                                                              |
+| `Resolution`                              | Use laser spot size or 1..10 pixel/mm                        |
+| `Laser spot size[mm]`                     |                                                              |
+| `Color to Grayscale conversion`           | 0.21R + 0.71G + 0.07<br />(R+G+B)/3<br />R<br />G<br />B<br />Max Color<br />Min Color |
+| `B/W conversion algorithm`                | B/W fixed threshold<br/>B/W random threshold<br/>Halftone<br/>Halftone row<br/>Halftone column<br/>Simple2D<br/>Floyd–Steinberg<br/>Jarvis-Judice-Ninke<br/>Grayscale |
+| `B/W threshold`                           |                                                              |
+| `Number of grey levels`                   |                                                              |
+| `Workpiece diameter for rotary axis [mm]` |                                                              |
+| `Use page outline`                        |                                                              |
+| `Preview only`                            |                                                              |
+| `debug`                                   |                                                              |
+
+
+
+#### Configuration Page "G-Code 1"
 
 | Setting                                        | Description                                                  |
 | ---------------------------------------------- | ------------------------------------------------------------ |
