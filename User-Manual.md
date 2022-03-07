@@ -2,9 +2,9 @@
 
 for Inkscape 0.9x
 
-[TOC]
 
-### Installing
+
+### Installation
 
 Simply copy all the *.py and *.inx files into the folder "Extensions" of Inkscape. Where this is located, take a look into *"Edit => Settings => System"* and use one of the folders configured in *"User extensions"* or *"Inkscape extensions"*
 
@@ -96,9 +96,11 @@ You also can do this externally with an Image Manipulation Program. If you do so
 
 ##### Grayscale processing
 
-(TBD)
+(some more text....)
 
-
+| `Number of grey levels` => | 2                                                            | 3                                                            | 4                                                            | 8                                                            | 128                                                          |
+| -------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| `Grayscale`                | <img src="MonaLisaBW_0017_Gray_2_preview.png" width="128" /> | <img src="MonaLisaBW_0018_Gray_3_preview.png" width="128" /> | <img src="MonaLisaBW_0019_Gray_4_preview.png" width="128" /> | <img src="MonaLisaBW_0020_Gray_8_preview.png" width="128" /> | <img src="MonaLisaBW_0023_Gray_128_preview.png" width="128" /> |
 
 
 
