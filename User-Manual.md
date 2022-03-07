@@ -57,15 +57,15 @@ The settings within this tab are related to produce a B/W or Grayscale image whi
 
 First you need grayscale data if you have an color image source. This can be done with `Color to Grayscale conversion`. Here the examples and differences
 
-| source                  | <img src="Mona_Lisa_by_Leonardo_da_Vinci_from_C2RMF.jpg" />  |                                                              |
+| source                  | <img src="Mona_Lisa_by_Leonardo_da_Vinci_from_C2RMF.jpg" width="128" /> |                                                              |
 | ----------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| `0.21R + 0.71G + 0.07B` | <img src="MonaLisa_C2G_0001_Gray_256_preview.png" style="zoom:48%;" /> | Natural brightness perception of the human eye               |
-| `(R+G+B)/3`             | <img src="MonaLisa_C2G_0002_Gray_256_preview.png" style="zoom:48%;" /> | Arithmetic mean                                              |
-| `R`                     | <img src="MonaLisa_C2G_0003_Gray_256_preview.png" style="zoom:48%;" /> | Use only the red channel                                     |
-| `G`                     | <img src="MonaLisa_C2G_0004_Gray_256_preview.png" style="zoom:48%;" /> | Use only the green channel                                   |
-| `B`                     | <img src="MonaLisa_C2G_0005_Gray_256_preview.png" style="zoom:48%;" /> | Use only the blue channel                                    |
-| `Max Color`             | <img src="MonaLisa_C2G_0006_Gray_256_preview.png" style="zoom:48%;" /> | Use the cannel with the highest value<br />This give the brightest image |
-| `Min Color`             | <img src="MonaLisa_C2G_0007_Gray_256_preview.png" style="zoom:48%;" /> | Use the cannel with the lowest value<br />This give the darkest image |
+| `0.21R + 0.71G + 0.07B` | <img src="MonaLisa_C2G_0001_Gray_256_preview.png" width="128" /> | Natural brightness perception of the human eye               |
+| `(R+G+B)/3`             | <img src="MonaLisa_C2G_0002_Gray_256_preview.png" width="128" /> | Arithmetic mean                                              |
+| `R`                     | <img src="MonaLisa_C2G_0003_Gray_256_preview.png" width="128" /> | Use only the red channel                                     |
+| `G`                     | <img src="MonaLisa_C2G_0004_Gray_256_preview.png" width="128" /> | Use only the green channel                                   |
+| `B`                     | <img src="MonaLisa_C2G_0005_Gray_256_preview.png" width="128" /> | Use only the blue channel                                    |
+| `Max Color`             | <img src="MonaLisa_C2G_0006_Gray_256_preview.png" width="128" /> | Use the cannel with the highest value<br />This give the brightest image |
+| `Min Color`             | <img src="MonaLisa_C2G_0007_Gray_256_preview.png" width="128" /> | Use the cannel with the lowest value<br />This give the darkest image |
 
 If non of this settings fits your need, you can do this also with an external Image Manipulation Program (e.g. [GIMP](https://www.gimp.org/)) and use that grayscale result, then this configuration has no effect.
 
@@ -75,21 +75,20 @@ For the laser engraving process the B/W processing is the simplest, the laser ha
 
 But getting good B/W date from a grayscale image is quite complex. Here are some examples 
 
-(TBD)
-
 | `B/W threshold` =>     | 64                                                           | 128                                                          | 192                                                          |
 | :--------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| `B/W fixed threshold`  | <img src="MonaLisaBW_0001_BW_64_preview.png" style="zoom:48%;" /> | <img src="MonaLisaBW_0002_BW_128_preview.png" style="zoom:48%;" /> | <img src="MonaLisaBW_0003_BW_192_preview.png" style="zoom:48%;" /> |
-| `B/W random threshold` | <img src="MonaLisaBW_0004_BW_rnd_preview.png" style="zoom:48%;" /> |                                                              |                                                              |
-|                        |                                                              |                                                              |                                                              |
-|                        |                                                              |                                                              |                                                              |
-|                        |                                                              |                                                              |                                                              |
-|                        |                                                              |                                                              |                                                              |
-|                        |                                                              |                                                              |                                                              |
+| `B/W fixed threshold`  | <img src="MonaLisaBW_0001_BW_64_preview.png" width="198" />  | <img src="MonaLisaBW_0002_BW_128_preview.png" width="198" /> | <img src="MonaLisaBW_0003_BW_192_preview.png" width="198" /> |
+| `B/W random threshold` | <img src="MonaLisaBW_0004_BW_rnd_preview.png" width="198" /> |                                                              |                                                              |
+| `Halftone`             | <img src="MonaLisaBW_0005_HT_preview.png" width="198" />     |                                                              |                                                              |
+| `Halftone row`         | <img src="MonaLisaBW_0006_HTrow_preview.png" width="198" />  |                                                              |                                                              |
+| `Halftone column`      | <img src="MonaLisaBW_0007_HTcol_preview.png" width="198" />  |                                                              |                                                              |
+| `Simple2D`             | <img src="MonaLisaBW_0008_S2D_64_preview.png" width="198" /> | <img src="MonaLisaBW_0009_S2D_128_preview.png" width="198" /> | <img src="MonaLisaBW_0010_S2D_192_preview.png" width="198" /> |
+| `Floyd–Steinberg`      | <img src="MonaLisaBW_0011_FS_64_preview.png" width="198" />  | <img src="MonaLisaBW_0012_FS_128_preview.png" width="198" /> | <img src="MonaLisaBW_0013_FS_192_preview.png" width="198" /> |
+| `Jarvis-Judice-Ninke`  | <img src="MonaLisaBW_0014_JJN_64_preview.png" width="198" /> | <img src="MonaLisaBW_0015_JJN_128_preview.png" width="198" /> | <img src="MonaLisaBW_0016_JJN_192_preview.png" width="198" /> |
 
 You also can do this externally with an Image Manipulation Program. If you do so and your source is already B/W you should use this setting:
 
-`Color to Grayscale conversion`  = `(R+G+B)/3` (But doesn't matter)
+`Color to Grayscale conversion`  = `(R+G+B)/3` (But this doesn't matter)
 
 `B/W conversion algorithm` = `B/W fixed threshold`
 
