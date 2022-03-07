@@ -57,15 +57,15 @@ The settings within this tab are related to produce a B/W or Grayscale image whi
 
 First you need grayscale data if you have an color image source. This can be done with `Color to Grayscale conversion`. Here the examples and differences
 
-| source                  | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/Mona_Lisa_by_Leonardo_da_Vinci_from_C2RMF.jpg" /> |                                                              |
+| source                  | <img src="Mona_Lisa_by_Leonardo_da_Vinci_from_C2RMF.jpg" />  |                                                              |
 | ----------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| `0.21R + 0.71G + 0.07B` | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0001_Gray_256_preview.png" style="zoom:48%;" /> | Natural brightness perception of the human eye               |
-| `(R+G+B)/3`             | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0002_Gray_256_preview.png" style="zoom:48%;" /> | Arithmetic mean                                              |
-| `R`                     | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0003_Gray_256_preview.png" style="zoom:48%;" /> | Use only the red channel                                     |
-| `G`                     | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0004_Gray_256_preview.png" style="zoom:48%;" /> | Use only the green channel                                   |
-| `B`                     | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0005_Gray_256_preview.png" style="zoom:48%;" /> | Use only the blue channel                                    |
-| `Max Color`             | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0006_Gray_256_preview.png" style="zoom:48%;" /> | Use the cannel with the highest value<br />This give the brightest image |
-| `Min Color`             | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisa_C2G_0007_Gray_256_preview.png" style="zoom:48%;" /> | Use the cannel with the lowest value<br />This give the darkest image |
+| `0.21R + 0.71G + 0.07B` | <img src="MonaLisa_C2G_0001_Gray_256_preview.png" style="zoom:48%;" /> | Natural brightness perception of the human eye               |
+| `(R+G+B)/3`             | <img src="MonaLisa_C2G_0002_Gray_256_preview.png" style="zoom:48%;" /> | Arithmetic mean                                              |
+| `R`                     | <img src="MonaLisa_C2G_0003_Gray_256_preview.png" style="zoom:48%;" /> | Use only the red channel                                     |
+| `G`                     | <img src="MonaLisa_C2G_0004_Gray_256_preview.png" style="zoom:48%;" /> | Use only the green channel                                   |
+| `B`                     | <img src="MonaLisa_C2G_0005_Gray_256_preview.png" style="zoom:48%;" /> | Use only the blue channel                                    |
+| `Max Color`             | <img src="MonaLisa_C2G_0006_Gray_256_preview.png" style="zoom:48%;" /> | Use the cannel with the highest value<br />This give the brightest image |
+| `Min Color`             | <img src="MonaLisa_C2G_0007_Gray_256_preview.png" style="zoom:48%;" /> | Use the cannel with the lowest value<br />This give the darkest image |
 
 If non of this settings fits your need, you can do this also with an external Image Manipulation Program (e.g. [GIMP](https://www.gimp.org/)) and use that grayscale result, then this configuration has no effect.
 
@@ -79,8 +79,8 @@ But getting good B/W date from a grayscale image is quite complex. Here are some
 
 | `B/W threshold` =>     | 64                                                           | 128                                                          | 192                                                          |
 | :--------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| `B/W fixed threshold`  | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisaBW_0001_BW_64_preview.png" style="zoom:48%;" /> | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisaBW_0002_BW_128_preview.png" style="zoom:48%;" /> | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisaBW_0003_BW_192_preview.png" style="zoom:48%;" /> |
-| `B/W random threshold` | <img src="/home/rainer/Projekte/gitHub/Inkscape.wiki/MonaLisaBW_0004_BW_rnd_preview.png" style="zoom:48%;" /> |                                                              |                                                              |
+| `B/W fixed threshold`  | <img src="MonaLisaBW_0001_BW_64_preview.png" style="zoom:48%;" /> | <img src="MonaLisaBW_0002_BW_128_preview.png" style="zoom:48%;" /> | <img src="MonaLisaBW_0003_BW_192_preview.png" style="zoom:48%;" /> |
+| `B/W random threshold` | <img src="MonaLisaBW_0004_BW_rnd_preview.png" style="zoom:48%;" /> |                                                              |                                                              |
 |                        |                                                              |                                                              |                                                              |
 |                        |                                                              |                                                              |                                                              |
 |                        |                                                              |                                                              |                                                              |
