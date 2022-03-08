@@ -35,13 +35,11 @@ The pull down entry can be changed in the *.inx file, look for `<submenu name="G
 
 My setup and why I did this fork:
 
-For Laser engraving and cutting I use this gantry cutter ([AL-1110](https://webseite.sorotec.de/produkte/alu-line/)) with this laser ([PLH3D-6W](https://optlasersgrav.com/Engraving-Laser-Heads-PLH3D-6W-Series)). And because it needs some time (distance) to accelerate to the set feed rate I have add the *"Distance for acceleration"* value which is added to the beginning and end of a scan line, so the engraving process is done with constant velocity.
+For Laser engraving and cutting I use this gantry cutter [Sorotec AL-1110](https://webseite.sorotec.de/produkte/alu-line/) with this laser [Opt Laser PLH3D-6W](https://optlasersgrav.com/Engraving-Laser-Heads-PLH3D-6W-Series) controlled by [LinuxCNC](http://linuxcnc.org/) and a [MESA 7I95 FPGA Ethernet IO interfaced](http://www.mesanet.com/fpgacardinfo.html) . And because it needs some time (distance) to accelerate to the set feed rate I have add the *"Distance for acceleration"* value which is added to the beginning and end of a scan line, so the engraving process is done with constant velocity.
 
-In my machine configuration I'm using not the spindle PWM and enable but I use a separate controller which is connected to the analog and digital in- and outputs which are available via [M62 to M68](http://linuxcnc.org/docs/html/gcode/m-code.html#mcode:m62-m65) codes. Therefore I made the GCode generation more flexible.
+In my machine configuration I'm using not the spindle PWM and enable but I use a separate controller which is connected to the analog and digital in- and outputs which are available via LinuxCNC [M62 to M68](http://linuxcnc.org/docs/html/gcode/m-code.html#mcode:m62-m65) codes for synchronous value changes while moving. Therefore I made the GCode generation more flexible, so it should be possible to use any kind of GCode (dialect) by configuration.
 
-Even if I tested it only with my setup it should be now possible to use any other machine setup now.
-
-
+Even if I tested it only with my setup it should be now possible to use any other machine setup.
 
 ### Detailed description 
 
@@ -57,7 +55,7 @@ The settings within this tab are related to produce a B/W or Grayscale image whi
 
 First you need grayscale data if you have an color image source. This can be done with `Color to Grayscale conversion`. Here the examples and differences
 
-| source                  | <img src="Mona_Lisa_by_Leonardo_da_Vinci_from_C2RMF.jpg" width="128" /> |                                                              |
+| color source            | <img src="Mona_Lisa_by_Leonardo_da_Vinci_from_C2RMF.jpg" width="128" /> | [MonaLisa](https://de.wikipedia.org/wiki/Mona_Lisa#/media/Datei:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg) |
 | ----------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | `0.21R + 0.71G + 0.07B` | <img src="MonaLisa_C2G_0001_Gray_256_preview.png" width="128" /> | Natural brightness perception of the human eye               |
 | `(R+G+B)/3`             | <img src="MonaLisa_C2G_0002_Gray_256_preview.png" width="128" /> | Arithmetic mean                                              |
@@ -96,13 +94,17 @@ You also can do this externally with an Image Manipulation Program. If you do so
 
 ##### Grayscale processing
 
-(some more text....)
+The grayscale mage processing is much more easy then getting a nice B/W picture, you only have to select the numbers of gray levels. With a number of 2 levels you have the same as an B/W image with a threshold of 128, with three you have 0%, 50% and 100% intensity and so on.
+
+To get nice grayscale result you have to choose the right material and configure good power levels and feed rate. 
+
+But the most important thing is, that your engraving hardware will move with a constant velocity during the active scan line phase and will not reduce speed or stop when changing the laser power. 
 
 | `Number of grey levels` => | 2                                                            | 3                                                            | 4                                                            | 8                                                            | 128                                                          |
-| -------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| `Grayscale`                | <img src="MonaLisaBW_0017_Gray_2_preview.png" width="128" /> | <img src="MonaLisaBW_0018_Gray_3_preview.png" width="128" /> | <img src="MonaLisaBW_0019_Gray_4_preview.png" width="128" /> | <img src="MonaLisaBW_0020_Gray_8_preview.png" width="128" /> | <img src="MonaLisaBW_0023_Gray_128_preview.png" width="128" /> |
+| ---- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| `Grayscale` | <img src="MonaLisaBW_0017_Gray_2_preview.png" width="128" /> | <img src="MonaLisaBW_0018_Gray_3_preview.png" width="128" /> | <img src="MonaLisaBW_0019_Gray_4_preview.png" width="128" /> | <img src="MonaLisaBW_0020_Gray_8_preview.png" width="128" /> | <img src="MonaLisaBW_0023_Gray_128_preview.png" width="128" /> |
 
-
+The number of gray level had an influence of the number of GCode commands for a scan line, because with an high level a little gray scale difference will create a new command. If you see sometimes unwanted black dots in the result, reducing the gray levels could help.
 
 #### GCode Parser
 
