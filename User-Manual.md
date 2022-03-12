@@ -1,9 +1,5 @@
 # GCode generator for raster images
 
-for Inkscape 0.9x
-
-
-
 ### Installation
 
 Simply copy all the *.py and *.inx files into the folder "Extensions" of Inkscape. Where this is located, take a look into *"Edit => Settings => System"* and use one of the folders configured in *"User extensions"* or *"Inkscape extensions"*
