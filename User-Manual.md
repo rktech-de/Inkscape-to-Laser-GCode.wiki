@@ -238,3 +238,12 @@ Todo....
 # Machine Setup Configuration Examples
 
 [LinuxCNC](Machine-Setup-Configuration-Examples)
+
+
+
+
+
+| Calibration images                                           |                                                       |
+| ------------------------------------------------------------ | ----------------------------------------------------- |
+| Gray wedge to find white and black level and also check the gamma | <img src="Gray_Wedge_10x50.svg" style="zoom:100%;" /> |
+

@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="10mm"
+   height="50mm"
+   viewBox="0 0 10 50"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
+   sodipodi:docname="Gray_Wedge_10x50.svg">
+  <defs
+     id="defs2">
+    <linearGradient
+       inkscape:collect="always"
+       id="linearGradient988">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop984" />
+      <stop
+         style="stop-color:#000000;stop-opacity:0;"
+         offset="1"
+         id="stop986" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient988"
+       id="linearGradient990"
+       x1="12.499999"
+       y1="296.44446"
+       x2="12.499999"
+       y2="242.55559"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,0.90000053,-2.4999995,29.699839)" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="5.6"
+     inkscape:cx="-43.562601"
+     inkscape:cy="69.982278"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="true"
+     inkscape:window-width="1713"
+     inkscape:window-height="1110"
+     inkscape:window-x="131"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     borderlayer="true">
+    <inkscape:grid
+       type="xygrid"
+       id="grid844"
+       units="mm"
+       spacingx="0.49999999"
+       spacingy="0.49999999" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Ebene 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-247)">
+    <rect
+       style="fill:#fefefe;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.07489271px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-8"
+       width="5"
+       height="4.5000157"
+       x="-1.0000007e-07"
+       y="247.49998" />
+    <rect
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.07489272px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834"
+       width="5"
+       height="4.5000148"
+       x="0"
+       y="292.5" />
+    <rect
+       style="fill:#191919;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.07489272px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3"
+       width="5"
+       height="4.5000153"
+       x="-2.9999998e-07"
+       y="288" />
+    <rect
+       style="fill:#333333;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.07489271px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-0"
+       width="5"
+       height="4.5000153"
+       x="-3.0000001e-07"
+       y="283.5" />
+    <rect
+       style="fill:#4d4d4d;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.07489271px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4"
+       width="5"
+       height="4.5000148"
+       x="-2.3162881e-08"
+       y="279" />
+    <rect
+       style="fill:#666666;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.07489271px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-4"
+       width="5"
+       height="4.5000148"
+       x="-2.3162881e-08"
+       y="274.5" />
+    <rect
+       style="fill:#808080;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.07489271px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-44"
+       width="5"
+       height="4.5000148"
+       x="-2.3162881e-08"
+       y="270" />
+    <rect
+       style="fill:#999999;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.07489271px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-7"
+       width="5"
+       height="4.5000153"
+       x="-2.3162942e-08"
+       y="265.5" />
+    <rect
+       style="fill:#b2b2b2;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.07489271px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-6"
+       width="5"
+       height="4.5000148"
+       x="-2.3162942e-08"
+       y="261" />
+    <rect
+       style="fill:#cccccc;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.07489271px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-3"
+       width="5"
+       height="4.5000148"
+       x="-2.3162942e-08"
+       y="256.5" />
+    <rect
+       style="fill:#e5e5e5;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.07489271px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1"
+       width="5"
+       height="4.5000153"
+       x="5.2939559e-23"
+       y="252" />
+    <rect
+       style="fill:url(#linearGradient990);fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.24839066px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-75"
+       width="4.9999995"
+       height="49.500008"
+       x="5"
+       y="247.5" />
+    <rect
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.03530458px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-9"
+       width="10"
+       height="0.49999642"
+       x="0"
+       y="247" />
+    <rect
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.01116429px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-9-6"
+       width="1.0000001"
+       height="0.49999642"
+       x="-1.5960465e-07"
+       y="256" />
+    <rect
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.01116429px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-9-6-2"
+       width="1.0000001"
+       height="0.49999642"
+       x="-1.5960465e-07"
+       y="260.5" />
+    <rect
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.01116429px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-9-6-1"
+       width="1.0000001"
+       height="0.49999642"
+       x="-1.5960465e-07"
+       y="265" />
+    <rect
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.01116429px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-9-6-7"
+       width="1.0000001"
+       height="0.49999642"
+       x="-1.5960465e-07"
+       y="269.5" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.01116429px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-9-6-8"
+       width="1.0000001"
+       height="0.49999642"
+       x="-1.5960465e-07"
+       y="274" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.01116429px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-9-6-5"
+       width="1.0000001"
+       height="0.49999642"
+       x="-1.5960465e-07"
+       y="278.5" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.01116429px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-9-6-74"
+       width="1.0000001"
+       height="0.49999642"
+       x="-1.5960467e-07"
+       y="283" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.01116429px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-9-6-18"
+       width="1.0000001"
+       height="0.49999642"
+       x="-1.5960465e-07"
+       y="287.5" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.01116429px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-9-6-59"
+       width="1.0000001"
+       height="0.49999642"
+       x="-2e-08"
+       y="292" />
+    <rect
+       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.01116429px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-9-6-75"
+       width="1.0000001"
+       height="0.49999642"
+       x="-1.3960465e-07"
+       y="296.5" />
+    <rect
+       style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.01116429px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="rect834-3-4-1-9-6-3"
+       width="1.0000001"
+       height="0.49999642"
+       x="-1.5960465e-07"
+       y="251.5" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-6.4646573"
+       y="243.90941"
+       id="text1699"><tspan
+         sodipodi:role="line"
+         id="tspan1697"
+         x="-6.4646573"
+         y="243.90941"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px">Black</tspan><tspan
+         sodipodi:role="line"
+         x="-6.4646573"
+         y="246.32135"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
+         id="tspan1701">level</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-4.0939932"
+       y="250.52753"
+       id="text1699-1-9"><tspan
+         sodipodi:role="line"
+         x="-4.0939932"
+         y="250.52753"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
+         id="tspan1701-5-6">0%</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-5.3047237"
+       y="255.10231"
+       id="text1699-1-2"><tspan
+         sodipodi:role="line"
+         x="-5.3047237"
+         y="255.10231"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
+         id="tspan1701-5-1">10%</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-5.3047237"
+       y="259.55505"
+       id="text1699-1-7"><tspan
+         sodipodi:role="line"
+         x="-5.3047237"
+         y="259.55505"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
+         id="tspan1701-5-8">20%</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-5.3047237"
+       y="264.12592"
+       id="text1699-1-5"><tspan
+         sodipodi:role="line"
+         x="-5.3047237"
+         y="264.12592"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
+         id="tspan1701-5-7">30%</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-5.3047237"
+       y="268.52753"
+       id="text1699-1-4"><tspan
+         sodipodi:role="line"
+         x="-5.3047237"
+         y="268.52753"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
+         id="tspan1701-5-18">40%</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-5.3047237"
+       y="273.02753"
+       id="text1699-1-59"><tspan
+         sodipodi:role="line"
+         x="-5.3047237"
+         y="273.02753"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
+         id="tspan1701-5-75">50%</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-5.3047237"
+       y="277.52753"
+       id="text1699-1-3"><tspan
+         sodipodi:role="line"
+         x="-5.3047237"
+         y="277.52753"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
+         id="tspan1701-5-88">60%</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-5.3047237"
+       y="282.02753"
+       id="text1699-1-31"><tspan
+         sodipodi:role="line"
+         x="-5.3047237"
+         y="282.02753"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
+         id="tspan1701-5-89">70%</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-5.3047237"
+       y="286.52753"
+       id="text1699-1-6"><tspan
+         sodipodi:role="line"
+         x="-5.3047237"
+         y="286.52753"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
+         id="tspan1701-5-4">80%</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-5.3047237"
+       y="291.09448"
+       id="text1699-1-33"><tspan
+         sodipodi:role="line"
+         x="-5.3047237"
+         y="291.09448"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
+         id="tspan1701-5-3">90%</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT';letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="-6.5154538"
+       y="295.60229"
+       id="text1699-1-8"><tspan
+         sodipodi:role="line"
+         x="-6.5154538"
+         y="295.60229"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.11666656px;line-height:0%;font-family:'Cataneo BT';-inkscape-font-specification:'Cataneo BT, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-feature-settings:normal;text-align:start;writing-mode:lr-tb;text-anchor:start;stroke-width:0.26458332px"
+         id="tspan1701-5-60">100%</tspan></text>
+  </g>
+</svg>
