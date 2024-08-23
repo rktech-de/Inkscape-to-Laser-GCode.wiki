@@ -110,6 +110,7 @@ The GCode generator didn't "produce" any kind of G or M commands in the python s
 
 * `Init code`: put in here everithing you need to setup your machine once at startup
 * `Start of line code`: put here the commands you need at the beginning of a new scanline
+* `Laser off travel code`: put here the commands you need to travel (fast) to a new position with laser off
 * `Power level change code`: this code is executed whenever the laser power value changes. It will be always set to minimum power level at the end of a scanline
 * `Post code`: put in here everithing you need to stop your machine once at the end
 
@@ -180,17 +181,23 @@ If the complete scan line is white no GCode is generated for this line. The star
 
 `Zig Zag X`: the laser will always move left to right at even and right to left at odd scan lines (start counting with line 0 as even) no matter if there are blank lines in between.
 
-`Fastest X`: with every new line it is calculated if the left/right or right/left start point is the nearest on from the current end position.
+`Fastest X`: with every new line it is calculated if the left/right or right/left start point is the nearest on from the current end position. If a distance of more then 3x the `Distance for acceleration` has to be passed with laser off within a can line. Travel started after with  `Distance for acceleration` when the Laser was switched off and ended with `Distance for acceleration` before the laser is switched on again.
 
-#### Configuration Page "Image setup"
-
-Todo....
+#### Configuration Page "General setup"
 
 | Setting                                   | Description                                                  |
 | ----------------------------------------- | ------------------------------------------------------------ |
 | `Export directory`                        | Directory path                                               |
 | `File Name`                               | File name for the preview and GCode file. The Filename will be extended with additional information which conversion and additional settings where selected. |
 | `Add numeric suffix to filename`          | Sdd a four digit increasing number to the filename so an already created preview and GCode file will not be overwriten |
+| `debug`                                   | Write all configuration settings into the GCode file         |
+| `Preview only`                            | Only create the preview image with the given parameters, but do not crate the GCode file |
+
+
+#### Configuration Page "Image setup"
+
+| Setting                                   | Description                                                  |
+| ----------------------------------------- | ------------------------------------------------------------ |
 | `Replace transparency with`               | This coulour will be used when your object(s) is smaler then the page size to fill the background.<br />Be aware, the the Inkscape document setting for the background coulor did not take affect here, the page background is always handled as "transparnt" coulor. |
 | `Resolution`                              | Select here the number of laser lines per mm you want to engrave depending on your laser spot size, or select  `Use laser spot size` to define it by the spot diameter. |
 | `Laser spot size[mm]`                     | Size of the laser spot diameter to calculate the number of scanlines per mm. This setting will only be used if you select `Use laser spot size` in the `Resolution` configuration. |
@@ -200,19 +207,18 @@ Todo....
 | `Number of grey levels`                   | This will specify the number of gray levels when using `Grayscale` as conversion algorithm. For all other algorithms it has no effect |
 | `Workpiece diameter for rotary axis [mm]` | This value is used to calculate the values for the rotary axis {APOS} and {BPOS}, do convert mm into degree values. |
 | `Use page outline`                        | If this check box is set the engraving size and zero point calculation is done by the Inkscape pagesize setting.<br />If not set, this calculation is done by the object size. If there are more then one object at the Inkscape page a bound box around all this objects is used. |
-| `Preview only`                            | Only create the preview image with the given parameters, but do not crate the GCode file |
-| `debug`                                   | Write all configuration settings into the GCode file         |
 
 
 
-#### Configuration Page "G-Code 1"
+#### Configuration Page "G-Code Laser"
 
 | Setting                                        | Description                                                  |
 | ---------------------------------------------- | ------------------------------------------------------------ |
-| `Name of this GCode setting`                   | The idea is, that in the final version there are more G-Code pages planned to easily switch between different setups, this field give you the possibility to give it a meaningful name. it is also put in the comment part of the GCode file |
+| `Name of this GCode setting`                   | The idea is, that in the final version there are more G-Code pages planned to easily switch between different setups, this field give you the possibility to give it a meaningful name. it is also put in the comment part of the GCode file. |
 | `Init code`                                    | Anything you need to setup your machine, you can add the homing sequence here.<br />Among other things I'm starting the laser power supply and wait for the ready signal.<br />You can insert *{NL}* to seperate the commands in different lines. |
 | `Post code`                                    | This is the code placed at the end of the GCode file, the M2 command has to be placed here. I also switch off the laser power here. |
-| `Start of line code`                           | This code line is generated at the beginning of a new scan line. I use this to go to the start position. the variables *{XPOS}* and *{YPOS}* are substituted with the coordinates. The acceleration distance is included here. you can use *{APOS}* and *{BPOS}* when you are using a rotary A or B axis, this values are in degree and calculated with the workpice diameter setting. Here A corespondent with Y and B with X. <br />*{PDIR}* will give an arrow with the **p**ath **dir**ection, and *{SCNL}* will give the **sc**a**n** **l**ine number. I use this for a comment in the GCode file. Also *{NL}* is possible. |
+| `Start of line code`                           | This code line is generated at the beginning of a new scan line. *{PDIR}* will give an arrow with the **p**ath **dir**ection, and *{SCNL}* will give the **sc**a**n** **l**ine number. I use this for a comment in the GCode file. Also *{NL}* is possible.<br />After a `Start of line code` always a `Laser off travel code` is generated. |
+| `Laser off travel code`                        | This code is used to travel with the maximum speed to the given position. The variables *{XPOS}* and *{YPOS}* are substituted with the coordinates. The acceleration distance is included here. you can use *{APOS}* and *{BPOS}* when you are using a rotary A or B axis, this values are in degree and calculated with the workpice diameter setting. Here A corespondent with Y and B with X. <br />This code is always executed after the `Start of line code` but is also used if in the `Scan image lines` the `Fastest X` or `Fastest Y` mode is enabled and a distance of more then 3x the `Distance for acceleration` has to be passed with laser off. Travel started with `Distance for acceleration` when the Laser was switched off and ended with `Distance for acceleration` before the laser is switched on again. |
 | `Power level change code`                      | This code line is generated anytime the laser power level changes. Here you should use the *{PCMT}* variable to set the laser ON/OFF command or *{POWT}* variable to set the laser power value defined by the MIN/MAX value for white/black. Also *{XPOS}*, *{YPOS}*, *{APOS}* and *{BPOS}* can (must) be used here. |
 | `Laser ON command`                             | When using the *{PCMT}* variable in the code config, it is substituted with this command setting when the image pixel color is below or equal the `Laser on threshold` setting. |
 | `Laser OFF command`                            | When using the *{PCMT}* variable in the code config, it is substituted with this command setting when the image pixel color is above  the `Laser on threshold` setting. |
@@ -222,16 +228,21 @@ Todo....
 | `Maximum laser power value`                    | This value is put into the *{POWT}* variable if the image pixel is set black. |
 | `Distance for acceleration`                    | This is the distance added to the left/right or top/bottom to allow the machine to accelerate and decelerate without affect to the engraving. |
 | `Z position`                                   | This value is put into the `{ZPOS}` variable.                |
+| `Optimize scan line`                           | `remove blank lines, reduce scan line length` this will skip lines with all pixel white, and reduce the scan line to the size between the most left and right not white pixel<br />`remove blank lines only` skip lines with all pixels withe, but use the full length of the scan line as engraving path <br />`no movement optimization` use all given scan lines in full length as engraving path |
+| `Scan image lines`                             | Define the processing of the direction of the engraving path as described above in the slicing section. |
+| `Zig zag offset`                               | when using `Zig Zag X` or `Fastest X` the offset value is added to X position calculation when move is right to left, same for Y position on bottom to top moves. this can be used for backlash compensation and/or laser power time delays. |
+| `Interleaved line scan with fixed laser power` | This can help on machines, where the power level change is not fast enough or will stop the laser movement so a dark "edge" is visible on gray level changes.<br />With this configuration switched on a scan line is repeated with all gray levels seperatly. The laser power level for this line is stored in *{POWL}* and can be used in the  `Start of line code` so the power level change can be done "outside" the image. In the `Power level change code` the laser is only switched on and off any more. But switching the laser on and off must be possible without stopping the movement. Be aware, that with activating this, every gray scale level need it's own line move and can increase the number of line moves dramatically. |
+
+#### Configuration Page "G-Code Image"
+
+| Setting                                        | Description                                                  |
+| ---------------------------------------------- | ------------------------------------------------------------ |
 | `Flip X`                                       | The pixel image data is flipped at the X axis (upside down) before prozessing the GCode (Preview image is not flipped). This is useful if your machine coordinate system is different from otheres, if the rotary axis is mounted 180° turned or if you engrave on the backside of glass. To get the final result in the same format then the inkscape image |
 | `Flip Y`                                       | The pixel image data is flipped at the Y axis before prozessing the GCode (Preview image is not flipped). |
 | `Invert (Black/White)`                         | If set to false (normal),  a black pixel had the highest laser power and white the lowest. If invert is active the white pixel had the highest laser power and black the lowest. Use this setting if your engraving material has an inverse color change, e.g. slate. |
 | `Gamma value for laser power output`           | calculate the gamma onto the laser power value, the `Minimum laser power value` and `Maximum laser power value` will not change, but the image will be darker for gamma values grater and brighter for values lower then 1. This can help to compensate the laser and/or material characteristic. |
 | `Zero point for width`                         | This will set the zero point for the GCode coordinate system to `Left`, `Center` or `Right`. Flipping the image has no affect to this setting. |
 | `Zero point for height`                        | This will set the zero point for the GCode coordinate system to `Top`, `Middle` or `Bottom`. Flipping the image has no affect to this setting. |
-| `Optimize scan line`                           | `remove blank lines, reduce scan line length` this will skip lines with all pixel white, and reduce the scan line to the size between the most left and right not white pixel<br />`remove blank lines only` skip lines with all pixels withe, but use the full length of the scan line as engraving path <br />`no movement optimization` use all given scan lines in full length as engraving path |
-| `Scan image lines`                             | Define the processing of the direction of the engraving path as described above in the slicing section. |
-| `Zig zag offset`                               | when using `Zig Zag X` or `Fastest X` the offset value is added to X position calculation when move is right to left, same for Y position on bottom to top moves. this can be used for backlash compensation and/or laser power time delays. |
-| `Interleaved line scan with fixed laser power` | This can help on machines, where the power level change is not fast enough or will stop the laser movement so a dark "edge" is visible on gray level changes.<br />With this configuration switched on a scan line is repeated with all gray levels seperatly. The laser power level for this line is stored in *{POWL}* and can be used in the  `Start of line code` so the power level change can be done "outside" the image. In the `Power level change code` the laser is only switched on and off any more. But switching the laser on and off must be possible without stopping the movement. Be aware, that with activating this, every gray scale level need it's own line move and can increase the number of line moves dramatically. |
 
 
 
